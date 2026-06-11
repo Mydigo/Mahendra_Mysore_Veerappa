@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahendra Veerappa · LUT University</title>
+<meta name="description" content="Mahendra Veerappa — PhD Researcher in biodiversity footprint and life cycle assessment at LUT University. Connect, view publications, or get in touch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F4EFE2;
+    --cream-soft:#EFE8D6;
+    --forest:#1F3D2B;
+    --pine:#2E4A38;
+    --clay:#B5532E;
+    --line:#D8CDB5;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--cream);
+    color:var(--pine);
+    font-family:'Libre Franklin',system-ui,sans-serif;
+    line-height:1.5;
+    min-height:100dvh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:2.5rem 1.25rem 2rem;
+  }
+  .wrap{width:100%;max-width:430px;flex:1;display:flex;flex-direction:column}
+
+  header{text-align:center;margin-bottom:1.75rem}
+  .mark{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:64px;height:64px;border-radius:50%;
+    background:var(--forest);margin-bottom:1.1rem;
+  }
+  .mark svg{width:32px;height:32px}
+  h1{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    font-size:2rem;
+    line-height:1.1;
+    color:var(--forest);
+    letter-spacing:-.01em;
+  }
+  .role{
+    font-weight:500;
+    font-size:.95rem;
+    color:var(--pine);
+    margin-top:.5rem;
+  }
+  .field{
+    display:inline-block;
+    margin-top:.85rem;
+    font-size:.8rem;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+    color:var(--clay);
+    border-top:2px solid var(--clay);
+    padding-top:.5rem;
+  }
+
+  nav{display:flex;flex-direction:column;gap:.75rem;margin-top:.5rem}
+  a.link{
+    display:flex;align-items:center;gap:.95rem;
+    background:var(--cream-soft);
+    border:1.5px solid var(--line);
+    border-radius:16px;
+    padding:.95rem 1.05rem;
+    text-decoration:none;
+    color:var(--forest);
+    transition:transform .12s ease,border-color .12s ease,background .12s ease;
+  }
+  a.link:hover,a.link:focus-visible{
+    border-color:var(--clay);
+    background:#fff;
+    transform:translateY(-1px);
+    outline:none;
+  }
+  a.link:focus-visible{box-shadow:0 0 0 3px rgba(181,83,46,.35)}
+  a.link:active{transform:translateY(0)}
+  .ico{
+    flex:0 0 auto;
+    width:42px;height:42px;border-radius:11px;
+    background:var(--forest);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .ico svg{width:22px;height:22px;fill:var(--cream)}
+  .txt{flex:1;min-width:0}
+  .txt .t{display:block;font-weight:600;font-size:1rem;line-height:1.2;color:var(--forest)}
+  .txt .s{
+    display:block;
+    font-size:.82rem;color:var(--pine);margin-top:.18rem;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .chev{flex:0 0 auto;color:var(--clay);opacity:.7}
+  .chev svg{width:18px;height:18px;fill:currentColor}
+
+  footer{
+    text-align:center;margin-top:2rem;padding-top:1.25rem;
+    border-top:1px solid var(--line);
+    font-size:.78rem;color:var(--pine);opacity:.75;
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    a.link{transition:none}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="mark" aria-hidden="true">
+        <!-- leaf -->
+        <svg viewBox="0 0 24 24" fill="none"><path d="M5 19c0-7 5-13 14-14 .5 6-1.5 14-9 14-1.7 0-3-.6-4-1.7C5.4 16 5 17.4 5 19Z" fill="#F4EFE2"/><path d="M16 7c-4 2-6.5 5-8 11" stroke="#1F3D2B" stroke-width="1.4" stroke-linecap="round"/></svg>
+      </span>
+      <h1>Mahendra Veerappa</h1>
+      <p class="role">PhD Researcher · LUT University</p>
+      <span class="field">Biodiversity footprint &amp; LCA</span>
+    </header>
+
+    <nav aria-label="Contact and profile links">
+      <a class="link" href="https://www.linkedin.com/in/mahendraveerappa" target="_blank" rel="noopener">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6 0h3.8v1.65h.05c.53-.95 1.83-1.95 3.77-1.95C20.5 8.7 22 10.5 22 14v7h-4v-6.2c0-1.48-.03-3.4-2.07-3.4-2.07 0-2.39 1.6-2.39 3.3V21H9V9Z"/></svg>
+        </span>
+        <span class="txt"><span class="t">LinkedIn</span><span class="s">Connect with me</span></span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="link" href="https://orcid.org/0009-0003-9642-5862" target="_blank" rel="noopener">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-3.4 5.1a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8ZM9.5 16.5H7.8v-6.4h1.7v6.4Zm2-6.4h3c2 0 3.4 1.4 3.4 3.2 0 1.9-1.5 3.2-3.5 3.2h-2.9v-6.4Zm1.7 1.5v3.4h1.2c1.2 0 1.9-.7 1.9-1.7 0-1.1-.7-1.7-1.9-1.7h-1.2Z"/></svg>
+        </span>
+        <span class="txt"><span class="t">ORCID</span><span class="s">Publications &amp; research record</span></span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="link" href="mailto:mahendra.mysore@lut.fi">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7L4.2 6.8h15.6L12 12Zm0 2.2 8-5.3V18H4V8.9l8 5.3Z"/></svg>
+        </span>
+        <span class="txt"><span class="t">Email</span><span class="s">mahendra.mysore@lut.fi</span></span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="link" href="https://www.lut.fi/en/about-lut/faculties/lut-school-energy-systems/sustainability-science" target="_blank" rel="noopener">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 21V9l8-5 8 5v12h-5v-6H9v6H4Zm2-2h1v-9.9L12 6.4l5 3.1V19h-1v-6H8v6H6Z"/></svg>
+        </span>
+        <span class="txt"><span class="t">Sustainability · LUT</span><span class="s">My research group at LUT</span></span>
+        <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span>
+      </a>
+    </nav>
+
+    <footer>Lappeenranta–Lahti University of Technology LUT</footer>
+  </div>
+</body>
+</html>
